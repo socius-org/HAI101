@@ -418,9 +418,8 @@ export const industry = {
       id: 'vaid',
       name: 'Dr. Sumer Vaid',
       url: 'https://sumervaid.com/',
-      role: 'Co-Founder and CEO',
-      company: 'Emergent Science',
-      lab: 'Postdoctoral Fellow, Harvard Business School AI Institute',
+      role: 'Postdoctoral Fellow',
+      company: 'Harvard Business School AI Institute',
       photo: 'speakers/vaid.jpg',
       logos: ['logos/harvard_shield.png'],
       previously: [
