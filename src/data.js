@@ -422,7 +422,7 @@ export const industry = {
       company: 'Emergent Science',
       lab: 'Postdoctoral Fellow, Harvard Business School AI Institute',
       photo: 'speakers/vaid.jpg',
-      logos: ['logos/emergent.png', 'logos/harvard_shield.png'], logoScale: [1.15],
+      logos: ['logos/harvard_shield.png'],
       previously: [
         'Postdoctoral Fellow, AI Institute, Harvard Business School',
         'Ph.D., Stanford University',
@@ -497,10 +497,6 @@ export const industry = {
     {
       name: 'Cookiy Labs', logo: 'logos/cookiy.svg', url: 'https://cookiylabs.com', mark: true,
       blurb: 'Cookiy Labs builds AI interviewers that talk with real people at scale, and is running 1M Voices (https://1mvoices.com), an open project to interview one million people worldwide in their own language.',
-    },
-    {
-      name: 'Emergent Science', logo: 'logos/emergent.png', url: 'https://workcast.emergentscience.ai', height: 40,
-      blurb: 'Emergent Science is a research spinout building Workcast, a simulation test bed for organisational decisions. Workcast couples persona models of employees with world models of their workplaces, so organisations can compare proposed changes, such as AI adoption and deployment strategies, before implementation.',
     },
     {
       name: 'MatrAIx', logo: 'logos/matraix.png', url: 'https://matraix.ai', height: 22,

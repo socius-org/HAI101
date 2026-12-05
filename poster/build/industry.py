@@ -1,5 +1,5 @@
 """HAI101 Industry Day poster, 24 x 36 in portrait: the day's programme, read from src/data.js.
-Run: python poster/build/industry.py   (output poster/HAI101-industry-24x36in.pdf)
+Run: python poster/build/industry.py   (output poster/HAI101-industry-24x36in.pdf and a .png beside it)
 
 Same look as the day posters (day.py), with a shorter key art band so six talks fit, company and school
 logos on the plates as on the site's cards, and a joint talk drawn with both speakers. The QR goes to industry.lumaUrl once it is set in
@@ -341,3 +341,9 @@ except PermissionError:
     os.remove(tmp); raise SystemExit(f"{OUT} is open in another program; close it and rerun.")
 print("saved", OUT, "row_h", round(row_h), "K", round(K, 2), "footer bottom", round(fy + 74), "of", H)
 page.get_pixmap(dpi=40).save(os.path.join(TMP, "industry-preview.png"))
+# a PNG beside the PDF for screens and social posts: 200 dpi, 4800 x 7200 px (PNG_DPI overrides; 0 skips it)
+PNG_DPI = int(os.environ.get("PNG_DPI", "200"))
+if PNG_DPI:
+    png = os.path.splitext(OUT)[0] + ".png"
+    page.get_pixmap(dpi=PNG_DPI, alpha=False).save(png)
+    print("saved", png)
