@@ -84,7 +84,7 @@ def logo_of(s):
 HOOKS = {"oh-intro": ("Why Human x AI?", "Opening lecture"),
          "gobet": ("Impact of AI on Human Expertise", "Canaries in the Coalmine"),
          "li-hao": ("Simulating the World with 8.3 Billion Persona Agents", ""),
-         "vaid": ("Building Digital Twins That Predict Individual Change", "N = 1"),
+         "vaid": ("Digital Fragmentation and Generative AI Use", "Across 103 Million Application Events"),
          "levy": ("AI as a Behavioural Scientist", "")}
 
 def hook_of(s):

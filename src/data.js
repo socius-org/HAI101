@@ -423,7 +423,6 @@ export const industry = {
       photo: 'speakers/vaid.jpg',
       logos: ['logos/harvard_shield.png'],
       previously: [
-        'Postdoctoral Fellow, AI Institute, Harvard Business School',
         'Ph.D., Stanford University',
         'Best Dissertation Award, Psychology of Technology Institute',
         'Funded by the AI Institute at Harvard and the Stanford Institute for Human-Centered AI',
