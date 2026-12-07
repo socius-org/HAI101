@@ -192,7 +192,7 @@ export const speakers = [
   },
   {
     id: 'peters',
-    name: 'Prof. Megan Peters',
+    name: 'Dr. Megan Peters',
     url: 'https://meganakpeters.org/',
     profile: 'https://profiles.ucl.ac.uk/104962-megan-peters',
     role: 'Associate Professor, Dept. of Experimental Psychology',
@@ -243,7 +243,7 @@ export const speakers = [
   },
   {
     id: 'sabatelli',
-    name: 'Prof. Matthia Sabatelli',
+    name: 'Dr. Matthia Sabatelli',
     url: 'https://paintception.github.io/',
     profile: 'https://www.rug.nl/staff/m.sabatelli/',
     role: 'Assistant Professor, Faculty of Science and Engineering',
