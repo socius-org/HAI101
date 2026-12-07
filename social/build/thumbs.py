@@ -91,6 +91,8 @@ def logo_of(s):
 # hooks: the few words that carry the thumbnail. Default: the shorter half of an "A: B" title, the other half small.
 HOOKS = {"oh-intro": ("Why Human x AI?", "Opening lecture"),
          "gobet": ("Impact of AI on Human Expertise", "Canaries in the Coalmine"),
+         "jin": ("Measuring Machine and Human Understanding", "Beyond the Right Answer"),
+         "sabatelli": ("Cognitive-Like Phenomena in Neural Learning", "When Machines Learn Like Us"),
          "li-hao": ("Simulating the World with 8.3 Billion Persona Agents", ""),
          "vaid": ("Digital Fragmentation and Generative AI Use", "Across 103 Million Application Events"),
          "levy": ("AI as a Behavioural Scientist", "")}
