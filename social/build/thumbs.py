@@ -72,12 +72,20 @@ def affiliation_of(s):
     return " · ".join(affs)
 
 def logo_of(s):
-    """Path of the institution logo for the plate (PNG only), or None."""
+    """Path of the logo for the plate: the first one listed (the company, on Industry Day), or None.
+    An SVG is rendered to a PNG in the temp folder first."""
     sid = ids_of(s)[0]
     lg = PEOPLE[sid].get("logos") or ([f"logos/{S.LOGOS[sid]}.png"] if sid in S.LOGOS else [])
     for l in lg:
+        src = os.path.join(S.REPO, "public/img", l)
         if l.endswith(".png"):
-            return os.path.join(S.REPO, "public/img", l)
+            return src
+        if l.endswith(".svg"):
+            import pymupdf
+            p = os.path.join(S.TMP, "logo-" + os.path.basename(l)[:-4] + ".png")
+            page = pymupdf.open(src)[0]
+            page.get_pixmap(matrix=pymupdf.Matrix(*(2 * (900 / page.rect.width,))), alpha=True).save(p)
+            return p
     return None
 
 # hooks: the few words that carry the thumbnail. Default: the shorter half of an "A: B" title, the other half small.
